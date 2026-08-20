@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 聊天配色（对应 client.py 中的标签颜色） -->
+    <color name="color_me">#0066CC</color>
+    <color name="color_other">#222222</color>
+    <color name="color_whisper">#C0392B</color>
+    <color name="color_system">#888888</color>
+    <color name="color_text">#222222</color>
+    <color name="color_file">#27AE60</color>
+
+    <!-- 聊天气泡背景 -->
+    <color name="bubble_me_color">#D6E9FF</color>
+    <color name="bubble_other_color">#EFEFEF</color>
+    <color name="bubble_whisper_color">#FBE4E0</color>
+
+    <!-- 引用块背景 -->
+    <color name="quote_bg">#F0F0F0</color>
+</resources>

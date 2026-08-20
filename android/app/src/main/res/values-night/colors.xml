@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式下的聊天配色（覆盖 values/colors.xml 中的同名颜色） -->
+    <color name="color_me">#8FBBFF</color>
+    <color name="color_other">#DDDDDD</color>
+    <color name="color_whisper">#FF8A80</color>
+    <color name="color_system">#9E9E9E</color>
+    <color name="color_text">#E8E8E8</color>
+    <color name="color_file">#6FDC8B</color>
+
+    <!-- 深色聊天气泡背景 -->
+    <color name="bubble_me_color">#24344D</color>
+    <color name="bubble_other_color">#333333</color>
+    <color name="bubble_whisper_color">#4A2A2A</color>
+
+    <!-- 深色引用块背景 -->
+    <color name="quote_bg">#2A2A2A</color>
+</resources>
